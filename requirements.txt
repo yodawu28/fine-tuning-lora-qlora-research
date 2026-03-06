@@ -1,0 +1,7 @@
+gradio
+torch
+transformers
+peft
+accelerate
+datasets
+rouge-score

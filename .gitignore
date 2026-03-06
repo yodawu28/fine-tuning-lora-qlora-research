@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+# *.ipynb
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Model artifacts (uncomment if you don't want to track large model files)
+# artifacts/fine_tuned_merged/*.safetensors
+# artifacts/fine_tuned_merged/model.safetensors
+# artifacts/lora_adapter/*.safetensors
+# artifacts/qlora_adapter/*.safetensors
+
+# Gradio
+gradio_cached_examples/
+flagged/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+coverage.xml
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Output files
+outputs/
+results/
+checkpoints/
+plan.md
+CLAUDE.md
+
+
+artifacts/
